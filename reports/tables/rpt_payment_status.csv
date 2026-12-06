@@ -1,0 +1,4 @@
+payment_method,orders,cancelled_orders,returned_orders,cancel_rate,return_rate
+cod,11054,892,360,0.0807,0.0326
+card,6085,186,171,0.0306,0.0281
+ewallet,7428,216,217,0.0291,0.0292

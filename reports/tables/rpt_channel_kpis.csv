@@ -1,0 +1,5 @@
+channel,signed_up_customers,buyers,buyer_rate,completed_orders,net_revenue_vnd,revenue_per_buyer_vnd,repeat_buyer_rate
+organic,4184,3184,0.761,9090,15007327300,4713357.0,0.5666
+referral,1794,1369,0.7631,4726,7961947750,5815886.0,0.6508
+ads,3555,2703,0.7603,4642,7799842200,2885624.0,0.3677
+social,2467,1907,0.773,4067,7058083600,3701145.0,0.4678

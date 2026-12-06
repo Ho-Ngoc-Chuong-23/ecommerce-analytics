@@ -1,0 +1,4 @@
+step,users_left,removed_by_step
+unique users in the export (after removing exact duplicate rows),12000,0
+after removing users assigned to both variants,11952,48
+after removing users without a full 14 day window,10526,1426

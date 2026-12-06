@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Run the whole analysis from scratch
+        run: make all
+
+      - name: Same seed must give the same numbers
+        run: |
+          cp reports/tables/rpt_monthly_kpis.csv /tmp/first_run.csv
+          make clean
+          make all
+          diff /tmp/first_run.csv reports/tables/rpt_monthly_kpis.csv
+
+      - name: Keep the generated report
+        uses: actions/upload-artifact@v4
+        with:
+          name: report
+          path: |
+            reports/
+            docs/images/

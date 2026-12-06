@@ -1,0 +1,19 @@
+{
+  "users_control": 5248,
+  "users_treatment": 5278,
+  "srm_chi2": 0.08550256507695231,
+  "srm_p_value": 0.7699745267657155,
+  "control_rate": 0.09222560975609756,
+  "treatment_rate": 0.10477453580901856,
+  "difference": 0.012548926052921003,
+  "ci_low": 0.0011669448836574316,
+  "ci_high": 0.023930907222184574,
+  "relative_lift": 0.13606769406142444,
+  "z": 2.160082048001261,
+  "p_value": 0.030766318490291322,
+  "control_revenue_per_user": 47413.10975609756,
+  "treatment_revenue_per_user": 50782.30390299356,
+  "revenue_t": 0.9562573716463956,
+  "revenue_p_value": 0.33896421246495356,
+  "users_needed_per_group_for_1_5pp": 6260
+}
